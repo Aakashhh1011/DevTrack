@@ -1,6 +1,7 @@
 
 const Project = require("../models/Project");
 const mongoose = require("mongoose");
+const Task = require("../models/Task");
 
 // Create project
 const createProject = async (req, res) => {
@@ -241,6 +242,7 @@ const updateProject = async (req, res) => {
 };
 
 // Delete project
+
 const deleteProject = async (req, res) => {
   try {
     const { id } = req.params;
@@ -252,7 +254,7 @@ const deleteProject = async (req, res) => {
       });
     }
 
-    const project = await Project.findOneAndDelete({
+    const project = await Project.findOne({
       _id: id,
       owner: req.user._id
     });
@@ -264,9 +266,14 @@ const deleteProject = async (req, res) => {
       });
     }
 
+    // Delete tasks belonging to this project.
+    await Task.deleteMany({ project: project._id });
+
+    await Project.deleteOne({ _id: project._id });
+
     return res.status(200).json({
       success: true,
-      message: "Project deleted successfully"
+      message: "Project and its tasks deleted successfully"
     });
 
   } catch (error) {
@@ -278,6 +285,7 @@ const deleteProject = async (req, res) => {
     });
   }
 };
+
 
 module.exports = {
   createProject,

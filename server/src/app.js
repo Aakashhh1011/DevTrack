@@ -12,8 +12,11 @@ const app = express();
 
 // Middleware
 app.use(cors({
-  origin: "http://localhost:5173",
-  credentials: true
+  origin: [
+  "http://localhost:5173",
+  "http://172.20.10.2:5173"
+],
+credentials: true
 }));
 
 app.use(express.json());
