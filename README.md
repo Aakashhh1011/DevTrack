@@ -49,6 +49,12 @@ DevTrack is a full-stack project and task management application designed to hel
 ### Edit a project
 ![Edit project form](screenshots/07-edit-project.webp)
 
+### Delete a task
+![Delete task confirmation](screenshots/09-task-delete-confirmation.webp)
+
+### Delete a project
+![Delete project confirmation](screenshots/10-project-delete-confirmation.webp)
+
 ## Project Structure
 
 ```text
