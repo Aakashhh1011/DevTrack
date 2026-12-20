@@ -235,34 +235,35 @@ The generated files will be available in `client/dist`.
 
 ## 7. Screenshots and Demonstration
 
-Add the application screenshots to the `screenshots/` directory. The
-following image links assume these filenames; change them if your actual
-filenames differ.
+### 1. Dashboard – Empty Workspace
+![Dashboard](screenshots/01-dashboard-empty.webp)
 
-### Dashboard
-
-![DevTrack Dashboard](screenshots/01-dashboard.webp)
-
-### Create Project
-
+### 2. Create Project
 ![Create Project](screenshots/02-create-project.webp)
 
-### Create Task
+### 3. Project Status Options
+![Project Status Options](screenshots/03-project-status-options.webp)
 
-![Create Task](screenshots/03-create-task.webp)
+### 4. Project with Task
+![Project with Task](screenshots/04-project-with-task.webp)
 
-### Task Completed
+### 5. Create Task
+![Create Task](screenshots/05-create-task.webp)
 
+### 6. Task Completed
 ![Task Completed](screenshots/06-task-completed.webp)
 
-### Edit Project
-
+### 7. Edit Project
 ![Edit Project](screenshots/07-edit-project.webp)
 
-### Delete Project Confirmation
+### 8. Delete Project Confirmation
+![Delete Project Confirmation](screenshots/08-delete-project-confirmation.webp)
 
-![Delete Project
-Confirmation](screenshots/08-delete-project-confirmation.webp)
+### 9. Delete Task Confirmation
+![Delete Task Confirmation](screenshots/09-task-delete-confirmation.webp)
+
+### 10. Project Delete Confirmation
+![Project Delete Confirmation](screenshots/10-project-delete-confirmation.webp)
 
 ## 8. AI Development Experience -- How CodeZero Was Used
 
